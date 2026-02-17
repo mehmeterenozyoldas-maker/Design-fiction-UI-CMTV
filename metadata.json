@@ -1,0 +1,7 @@
+{
+  "name": "crayz ",
+  "description": "A real-time interactive 3D particle mirror that reacts to AI model predictions using the webcam.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
